@@ -2,6 +2,7 @@
 .env
 web/.env
 hardware/laptop_bridge/.env
+*.PublishSettings
 
 # OS & Editor files
 .DS_Store
