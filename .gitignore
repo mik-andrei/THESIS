@@ -1,0 +1,27 @@
+# Environment & Secrets (NEVER commit real Azure credentials)
+.env
+web/.env
+hardware/laptop_bridge/.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python virtual environments & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+hardware/laptop_bridge/offline_buffer.db
+hardware/laptop_bridge/*.log
+
+# Local backups & temp logs
+*.bak
+*.log
+scratch/
+
+# SSL Certificates (keep local or mount via Azure App Service)
+certs/*.pem
+!certs/.gitkeep
